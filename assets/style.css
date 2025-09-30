@@ -1,0 +1,33 @@
+body {
+    background: linear-gradient(135deg, #153677, #4e085f);
+    width: 100%;
+    min-height: 100vh;
+    /* overflow: hidden; */
+}
+.todo-app {
+    width: 100%;
+    max-width: 550px;
+    background-color: white;
+    margin: 100px auto;
+    padding: 30px 30px 70px;
+}
+.btn {
+    background-color: #ff5945;
+    height: 100%;
+}
+.btn:hover,
+.btn:focus,
+.btn:active {
+    background-color: #ff5945 !important;
+    color: white !important;
+}
+.form-check svg {
+    margin-left: 190px;
+    cursor: pointer;
+}
+.form-check-input:checked {
+    background-color: #ff5945;
+    border-color: #ff5945;
+}
+
+
